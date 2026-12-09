@@ -9,6 +9,7 @@
   * { box-sizing: border-box; }
   body { margin:0; font:15px/1.4 system-ui, sans-serif; background:var(--bg); color:var(--ink); }
   header { background:var(--accent); color:#fff; padding:14px 20px; font-size:20px; font-weight:600; }
+  .header-title { display:inline-flex; align-items:center; gap:12px; }
   main { display:grid; grid-template-columns: 1fr 340px; gap:16px; padding:16px; max-width:1100px; margin:auto; }
   @media (max-width:800px){ main{grid-template-columns:1fr;} }
   section { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
@@ -39,7 +40,10 @@
 </head>
 <body>
 <header style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-  <span>☕ Cafeteria Inventory</span>
+  <span class="header-title">
+    <img src="data:image/png;base64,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" width="36" height="36" alt="G2">
+    <span>Cafeteria Inventory</span>
+  </span>
   <span id="loc-switch" class="switch">
     <button data-loc="gurgaon">📍 Gurgaon</button><button data-loc="bangalore">📍 Bangalore</button>
   </span>
@@ -100,6 +104,14 @@
         <button class="ghost" id="copy">Copy</button>
       </div>
       <div id="msg"></div>
+    </section>
+    <section style="margin-top:16px">
+      <h2>Order history</h2>
+      <p class="muted">Saved in this browser for the selected location. To record an earlier order, enter its items in Needed items and choose its original date.</p>
+      <label>Order date <input id="order-date" type="date"></label>
+      <button id="record-order">Record order</button>
+      <div id="order-status" role="status"></div>
+      <div id="order-history"></div>
     </section>
   </div>
 </main>
@@ -219,6 +231,64 @@ function renderRecipients() {
   save('recipients', recipients);
 }
 
+const orderPrefix = 'cafeteria-order:';
+function localDay() {
+  const now = new Date();
+  return new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0,10);
+}
+$('order-date').value = localDay();
+function snapshotOrder(date) {
+  return { date, recorded: Date.now(), location: loc, items: cart.map(item => ({...item})),
+    recipients: [...recipients], sender: gEmail || '' };
+}
+function renderOrders() {
+  const panel = $('order-history');
+  panel.replaceChildren();
+  try {
+    const prefix = orderPrefix + loc + ':';
+    const orders = Object.keys(localStorage).filter(k => k.startsWith(prefix))
+      .map(k => JSON.parse(localStorage.getItem(k)))
+      .sort((a,b) => b.date.localeCompare(a.date) || b.recorded - a.recorded);
+    if (!orders.length) panel.textContent = 'No orders recorded yet.';
+    for (const order of orders) {
+      const details = document.createElement('details');
+      const heading = document.createElement('summary');
+      heading.textContent = order.date + ' · ' + order.items.map(i => i.name).join(', ');
+      details.append(heading);
+      const list = document.createElement('ul');
+      for (const item of order.items) {
+        const row = document.createElement('li');
+        row.textContent = item.name + ' — ' + item.qty + ' ' + item.unit;
+        list.append(row);
+      }
+      details.append(list);
+      const info = document.createElement('p');
+      info.textContent = [order.method, order.sender, order.recipients.join(', ')].filter(Boolean).join(' · ');
+      details.append(info);
+      panel.append(details);
+    }
+  } catch { panel.textContent = 'Order history could not be read from browser storage.'; }
+}
+function persistOrder(order, method) {
+  localStorage.setItem(orderPrefix + order.location + ':' + crypto.randomUUID(), JSON.stringify({...order, method}));
+  renderOrders();
+}
+$('record-order').onclick = () => {
+  const date = $('order-date').value;
+  const status = $('order-status');
+  if (!cart.length || !date || date > localDay()) {
+    status.textContent = 'Add the ordered items and choose today or an earlier date.';
+    return;
+  }
+  if (!confirm('Record these items as an order for ' + LOCS[loc] + ' on ' + date + '?')) return;
+  try {
+    persistOrder(snapshotOrder(date), 'Manually recorded');
+    status.textContent = 'Order recorded.';
+  } catch { status.textContent = 'Could not save this order in browser storage.'; }
+};
+window.addEventListener('storage', e => {
+  if (!e.key || e.key.startsWith(orderPrefix)) renderOrders();
+});
 function buildText() {
   const lines = cart.map(c => `- ${c.name}: ${c.qty} ${c.unit}`);
   return `Cafeteria restock request - ${LOCS[loc]} (${new Date().toLocaleDateString()})\n\n${lines.join('\n')}\n`;
@@ -226,7 +296,7 @@ function buildText() {
 
 function switchLoc(l) {
   save('items', items);                       // keep the location we're leaving
-  loc = l; LS.setItem('loc', l);
+  $('order-status').textContent = ''; loc = l; LS.setItem('loc', l);
   items = load('items', SEED[loc]); cart = load('cart', []).filter(c => c.name); recipients = load('recipients', []);
   $('search').value = ''; $('msg').textContent = '';
   renderAll();
@@ -237,7 +307,7 @@ function renderAll() {
   $('stock-title').textContent = `Stock — ${LOCS[loc]}`;
   document.title = `Cafeteria Inventory · ${LOCS[loc]}`;
   document.querySelectorAll('#loc-switch button').forEach(b => b.classList.toggle('active', b.dataset.loc === loc));
-  renderStock(); renderCart(); renderRecipients(); save('items', items); }
+  renderOrders(); renderStock(); renderCart(); renderRecipients(); save('items', items); }
 function addToCart(name, unit, qty) { if (!inCart(name)) cart.push({name, qty: round(qty), unit}); renderAll(); }
 const suggest = i => Math.max(1, i.min * 2 - i.qty);
 
@@ -344,6 +414,7 @@ $('send').onclick = async () => {
     $('msg').textContent = 'Not signed in with Google, so your mail app was opened. Press Send there.';
     return;
   }
+  const order = snapshotOrder(localDay());
   const btn = $('send'); btn.disabled = true; $('msg').textContent = 'Sending…';
   try {
     const mime = [`From: ${gEmail}`, `To: ${recipients.join(', ')}`, `Subject: =?UTF-8?B?${b64(subject)}?=`,
@@ -354,7 +425,10 @@ $('send').onclick = async () => {
     });
     if (r.status === 401) { gToken = null; throw new Error('Your Google session expired. Sign out and sign in again.'); }
     if (!r.ok) throw new Error((await r.json()).error?.message || r.statusText);
-    $('msg').textContent = `✓ Sent from ${gEmail} to ${recipients.join(', ')}`;
+    try {
+      persistOrder(order, 'Sent by Gmail');
+      $('msg').textContent = 'Sent and recorded for ' + LOCS[order.location] + '.';
+    } catch { $('msg').textContent = 'Email sent. Order history could not be saved.'; }
   } catch (e) {
     $('msg').textContent = 'Could not send: ' + e.message;
   }
